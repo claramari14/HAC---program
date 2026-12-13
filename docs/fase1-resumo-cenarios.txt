@@ -1,0 +1,174 @@
+
+════════════════════════════════════════════════════════════════════════
+CORPO PADRÃO
+Mulher de 24 anos saudável, no 7º dia do ciclo, dormindo bem, comendo o suficiente e fazendo exercício regular.
+════════════════════════════════════════════════════════════════════════
+
+Exames (valor | referência):
+    ACTH                                    25 pg/mL    (10–60)
+    Cortisol                                14 µg/dL    (5–23)
+    Aldosterona                              8 ng/dL    (3–16)
+    Renina                                   1 relativo (0,5–2,5)
+    17-OH-progesterona                    0,79 ng/mL    (0,1–2)
+    Androstenediona                        1,5 ng/mL    (0,3–3,3)
+    Testosterona total                      35 ng/dL    (15–70)
+    DHEA-S                                 200 µg/dL    (65–380)
+    TSH                                    1,8 mUI/L    (0,4–4)
+    T4 livre                              1,25 ng/dL    (0,8–1,8)
+    Insulina                                 7 µUI/mL   (2–20)
+    Estradiol                             61,3 pg/mL    (20–150)
+    Progesterona                          0,43 ng/mL    (0,1–1,5)
+    LH                                    6,33 mUI/mL   (2–12)
+    FSH                                   6,17 mUI/mL   (3–10)
+    Prolactina                              10 ng/mL    (4–25)
+    Glicemia de jejum                       88 mg/dL    (70–99)
+    Sódio                                  140 mEq/L    (135–145)
+    Potássio                               4,2 mEq/L    (3,5–5)
+    Cálcio total                           9,4 mg/dL    (8,5–10,2)
+    Pressão sistólica                      110 mmHg     (90–129)
+    Pressão diastólica                      70 mmHg     (60–84)
+    Frequência cardíaca                     72 bpm      (60–100)
+    Hidratação / volume de sangue          100 %        (94–106)
+    Hemoglobina                           13,5 g/dL     (12–15,5)
+
+Ciclo: regular, fase folicular, chance de ovulação 100%.
+  O ciclo está regular, com ovulação.
+
+Padrões:
+  Nenhum padrão alterado.
+
+Achados:
+  Nenhum achado.
+
+Por quê? (cadeias causais)
+
+Confiança: alta. O corpo está no padrão: as regras usadas são de fisiologia consolidada.
+
+════════════════════════════════════════════════════════════════════════
+HAC CLÁSSICA PERDEDORA DE SAL SEM TRATAMENTO
+A 21-hidroxilase funciona quase nada (cerca de 0,5%). Faltam cortisol e aldosterona, e sobram andrógenos.
+════════════════════════════════════════════════════════════════════════
+
+⚠ Sinais de crise adrenal
+  Isto exige atendimento de emergência.
+  Siga o plano de emergência do seu endocrinologista.
+
+Exames (valor | referência):
+  ↑ ACTH                                   302 pg/mL    (10–60)
+  ↓ Cortisol                              2,02 µg/dL    (5–23)
+  ↓ Aldosterona                           1,19 ng/dL    (3–16)
+  ↑ Renina                                10,2 relativo (0,5–2,5)
+  ↑ 17-OH-progesterona                    67,8 ng/mL    (0,1–2)
+  ↑ Androstenediona                       9,09 ng/mL    (0,3–3,3)
+  ↑ Testosterona total                     194 ng/dL    (15–70)
+  ↑ DHEA-S                                 426 µg/dL    (65–380)
+    TSH                                    1,8 mUI/L    (0,4–4)
+    T4 livre                              1,25 ng/dL    (0,8–1,8)
+    Insulina                               5,5 µUI/mL   (2–20)
+    Estradiol                             42,1 pg/mL    (20–150)
+  ↑ Progesterona                          4,87 ng/mL    (0,1–1,5)
+    LH                                    5,18 mUI/mL   (2–12)
+    FSH                                      4 mUI/mL   (3–10)
+    Prolactina                            9,38 ng/mL    (4–25)
+    Glicemia de jejum                       72 mg/dL    (70–99)
+  ↓ Sódio                                  131 mEq/L    (135–145)
+  ↑ Potássio                              5,56 mEq/L    (3,5–5)
+    Cálcio total                           9,4 mg/dL    (8,5–10,2)
+  ↓ Pressão sistólica                     82,5 mmHg     (90–129)
+  ↓ Pressão diastólica                    53,5 mmHg     (60–84)
+    Frequência cardíaca                   84,1 bpm      (60–100)
+  ↓ Hidratação / volume de sangue         85,6 %        (94–106)
+    Hemoglobina                           15,4 g/dL     (12–15,5)
+
+Ciclo: anovulatorio, fase folicular, chance de ovulação 0%.
+  O ciclo ficou sem ovulação porque os andrógenos altos atrapalham o amadurecimento do folículo, e a progesterona produzida fora de hora pela adrenal bloqueia a ovulação, e o GnRH do hipotálamo está freado (CRH alto, o hormônio do estresse no hipotálamo; leptina baixa, sinal de pouca energia guardada).
+
+Padrões:
+  • Padrão compatível com crise adrenal (evidência A)
+  • Padrão compatível com HAC clássica perdedora de sal sem tratamento (evidência A)
+
+Achados:
+  • [emergencia] Risco de crise adrenal: O cortisol disponível (14% do que o corpo precisa agora) não basta para manter a pressão, a glicose e o sódio. Sem tratamento rápido, isso pode evoluir para choque.
+  • [grave] Cortisol insuficiente para as necessidades do corpo: O cortisol está em 2,02 µg/dL. Sem atividade suficiente da 21-hidroxilase, a 17-OH-progesterona não vira cortisol, mesmo com muito ACTH. Isso causa cansaço, tontura, náusea e deixa o corpo sem defesa em caso de doença.
+  • [grave] Desidratação importante: O volume circulante está em cerca de 86% do normal. A aldosterona (ou a fludrocortisona) faz o rim segurar sódio e água. Progesterona e 17-OH-progesterona em excesso competem com a aldosterona no rim e aumentam a perda de sal.
+  • [moderada] Potássio alto (hipercalemia): Potássio em 5,6 mEq/L. A aldosterona faz o rim eliminar potássio; sem ela, o potássio se acumula. A adrenalina também empurra potássio para dentro das células. Potássio alto pode desregular o ritmo do coração.
+  • [moderada] Pressão baixa: Pressão em 83/54 mmHg. O cortisol é necessário para os vasos responderem à adrenalina. Sem ele, a pressão cai; em excesso, ela sobe. Mais volume de sangue eleva a pressão; menos volume a reduz. Pode causar tontura ao levantar e desmaio.
+  • [moderada] Ciclos sem ovulação: O ciclo ficou sem ovulação porque os andrógenos altos atrapalham o amadurecimento do folículo, e a progesterona produzida fora de hora pela adrenal bloqueia a ovulação, e o GnRH do hipotálamo está freado (CRH alto, o hormônio do estresse no hipotálamo; leptina baixa, sinal de pouca energia guardada). Com pouca ovulação, fica mais difícil engravidar.
+  • [moderada] Estrogênio baixo: alerta para os ossos: O estradiol está em 42,1 pg/mL. FSH e LH fazem o folículo crescer e produzir estradiol. Sem estrogênio por meses, o osso perde massa; na mulher jovem, isso reduz o pico de massa óssea para o resto da vida.
+  • [moderada] Humor mais instável: Estresse, sono ruim, tireoide alterada, estrogênio baixo, cortisol alterado e os dias antes da menstruação afetam o humor.
+  • [moderada] Cansaço: Sono, tireoide, anemia, cortisol, glicose e sódio influenciam a energia do dia a dia.
+  • [moderada] Andrógenos muito altos (risco de virilização): Testosterona total em 194 ng/dL e livre em 23,2 pg/mL. Cerca de metade da testosterona da mulher vem da conversão da androstenediona na pele e na gordura. Causa acne, oleosidade e pelos em excesso; em níveis assim, pode engrossar a voz e aumentar o clitóris.
+  • [leve] Sódio baixo (hiponatremia): Sódio em 131 mEq/L. A aldosterona faz o rim segurar sódio; sem ela, o sódio é perdido na urina. Com ADH alto, o rim segura água demais e dilui o sódio. Sem ADH, o sódio tende a subir.
+  • [leve] Endométrio exposto ao estrogênio sem progesterona: Sem ovulação não se forma o corpo lúteo, então falta progesterona para equilibrar o estrogênio. Por meses, o endométrio pode engrossar demais e sangrar de forma irregular.
+  • [leve] ACTH alto: a pele pode escurecer: ACTH em 302 pg/mL. O ACTH nasce da mesma molécula do hormônio que estimula os melanócitos; muito ACTH escurece dobras da pele, cicatrizes e gengivas.
+
+Por quê? (cadeias causais)
+  Potássio: Atividade da 21-hidroxilase → Aldosterona ↓ → Potássio ↑
+  Testosterona total: Atividade da 21-hidroxilase → Cortisol ↓ → ACTH ↑ → Androstenediona ↑ → Testosterona total ↑
+  Glicemia de jejum: Atividade da 21-hidroxilase → Cortisol ↓ → Glicemia de jejum ↓
+  Cortisol: Atividade da 21-hidroxilase → Cortisol ↓
+
+Lembrete: Em febre, vômito, infecção ou cirurgia, a dose de estresse segue o plano escrito do endocrinologista.
+
+Lembrete: Vômitos que impedem tomar o remédio exigem atendimento de emergência.
+
+Lembrete: Levar o cartão de emergência ajuda a equipe a agir rápido.
+
+Confiança: alta. 89% do efeito vem de regras de fisiologia consolidada (nível A), 10% de regras com boa evidência mas intensidade variável (B) e 1% de simplificações do modelo (C). A direção dos efeitos é confiável; os números exatos são aproximados.
+
+════════════════════════════════════════════════════════════════════════
+HAC PERDEDORA DE SAL COM TRATAMENTO ADEQUADO
+Mesma enzima, com hidrocortisona e fludrocortisona adequadas. O corpo volta para perto do equilíbrio.
+════════════════════════════════════════════════════════════════════════
+
+Exames (valor | referência):
+    ACTH                                  14,5 pg/mL    (10–60)
+    Cortisol                              18,1 µg/dL    (5–23)
+  ↓ Aldosterona                           1,09 ng/dL    (3–16)
+    Renina                                1,16 relativo (0,5–2,5)
+  ↑ 17-OH-progesterona                    11,7 ng/mL    (0,1–2)
+    Androstenediona                       2,57 ng/mL    (0,3–3,3)
+    Testosterona total                    57,6 ng/dL    (15–70)
+    DHEA-S                                 150 µg/dL    (65–380)
+    TSH                                   1,79 mUI/L    (0,4–4)
+    T4 livre                              1,24 ng/dL    (0,8–1,8)
+    Insulina                              7,28 µUI/mL   (2–20)
+    Estradiol                             58,4 pg/mL    (20–150)
+    Progesterona                          1,15 ng/mL    (0,1–1,5)
+    LH                                     6,6 mUI/mL   (2–12)
+    FSH                                   5,68 mUI/mL   (3–10)
+    Prolactina                            9,93 ng/mL    (4–25)
+    Glicemia de jejum                     81,8 mg/dL    (70–99)
+    Sódio                                  141 mEq/L    (135–145)
+    Potássio                               4,4 mEq/L    (3,5–5)
+    Cálcio total                          9,39 mg/dL    (8,5–10,2)
+    Pressão sistólica                      108 mmHg     (90–129)
+    Pressão diastólica                    69,1 mmHg     (60–84)
+    Frequência cardíaca                   63,2 bpm      (60–100)
+    Hidratação / volume de sangue         99,2 %        (94–106)
+    Hemoglobina                           13,8 g/dL     (12–15,5)
+
+Ciclo: irregular, fase folicular, chance de ovulação 58%.
+  O ciclo ficou irregular porque a progesterona produzida fora de hora pela adrenal bloqueia a ovulação, e os andrógenos altos atrapalham o amadurecimento do folículo.
+
+Padrões:
+  • Padrão compatível com HAC clássica perdedora de sal com tratamento adequado (evidência A)
+
+Achados:
+  • [leve] Ciclo irregular: O ciclo ficou irregular porque a progesterona produzida fora de hora pela adrenal bloqueia a ovulação, e os andrógenos altos atrapalham o amadurecimento do folículo.
+
+Por quê? (cadeias causais)
+  Potássio: Atividade da 21-hidroxilase → Adrenalina ↓ → Potássio ↑
+  Testosterona total: Atividade da 21-hidroxilase → Androstenediona ↑ → Testosterona total ↑
+  Glicemia de jejum: Atividade da 21-hidroxilase → Adrenalina ↓ → Glucagon ↓ → Glicemia de jejum ↓
+  Cortisol: Reposição de hidrocortisona → Cortisol ↑
+
+Lembrete: Em febre, vômito, infecção ou cirurgia, a dose de estresse segue o plano escrito do endocrinologista.
+
+Lembrete: Vômitos que impedem tomar o remédio exigem atendimento de emergência.
+
+Lembrete: Levar o cartão de emergência ajuda a equipe a agir rápido.
+
+Confiança: alta. 90% do efeito vem de regras de fisiologia consolidada (nível A), 10% de regras com boa evidência mas intensidade variável (B) e 0% de simplificações do modelo (C). A direção dos efeitos é confiável; os números exatos são aproximados.
+
+Simulador educativo: não faz diagnóstico e não orienta tratamento.
